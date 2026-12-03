@@ -145,8 +145,6 @@ int main(void)
     HAL_Delay(p1);
     HAL_GPIO_WritePin(LD2_GPIO_Port,LD2_Pin,GPIO_PIN_RESET);
     HAL_Delay(p2);
-
-
   }
   /* USER CODE END 3 */
 }

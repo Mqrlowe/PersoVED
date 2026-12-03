@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+"_4, _3, _2, ",,4,,
+"C1, C2",1206,2,22uF,
+J1,PinSocket_1x03_P2.54mm_Vertical,1,Conn_01x03_Pin,
+J2,WR-WTB-1x06-2.54mm-Horizontal-61900611021,1,Conn_01x06_Pin,
+J3,"TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal",1,Screw_Terminal_01x03,
+R1,1206,1,120ohm,
+U1,SOIC-8_3.9x4.9mm_P1.27mm,1,MCP2562-H-SN,

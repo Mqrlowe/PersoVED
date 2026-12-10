@@ -2346,7 +2346,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "0.1uF"
 			(at 87.122 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2661,7 +2661,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "0.1uF"
 			(at 57.912 64.516 0)
 			(show_name no)
 			(do_not_autoplace no)
